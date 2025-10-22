@@ -27,5 +27,5 @@ Allows users to view events, register, and organizers to manage events.
 
 1. Clone the repository:
 ```bash
-git clone  https://github.com/nebutty/CodeAlpha_EventRegistrationSystem-.git
+git clone https://github.com/nebutty/EventRegistrationSystem_Backend.git
 cd event-registration
